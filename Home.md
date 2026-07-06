@@ -1,5 +1,3 @@
-# DiGi.BDL Wiki
-
 A dedicated parser and object serializer for the Building Description Language (BDL) format, enabling EDSL Tas and other simulation engines to import/export structured building configurations.
 
 * **Target Framework:** `netstandard2.0`
